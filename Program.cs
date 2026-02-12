@@ -2,13 +2,14 @@
 
 class Program {
   static void Main() {
-    int baseNumber, exponent, powerResult;
-    int secondCharIndex = 1;
-    int initialValue = 1;
-    int minNumberForTransformation = 100;
+    int baseNumber, exponent, powerResult, secondCharIndex, initialValue, minNumberForTransformation;
+    secondCharIndex = 1;
+    initialValue = 1;
+    minNumberForTransformation = 100;
 
     Console.Write("Task 1: Power calculation\nEnter base number: ");
     baseNumber = Convert.ToInt32(Console.ReadLine());
+
     Console.Write("Enter exponent: ");
     exponent = Convert.ToInt32(Console.ReadLine());
 
